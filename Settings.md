@@ -1,3 +1,5 @@
+Back to [[Home]]
+***
 The Settings service provides initial data for setting up crawler and analytical services at first start.
 It can be requested to obtain the following:
 
