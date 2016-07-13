@@ -1,5 +1,5 @@
 All list of components:
-- [[Crawler]] – crawl the web
+- [[Crawler]] – crawl the web. [Repository](https://github.com/xtrmstep/FhdSettings)
 - [[HTML Queue]]
 - [[Url Queue]] – url queue for crawling
 - [[Settings]] – provide settings to analizer and crawler
