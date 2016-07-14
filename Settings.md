@@ -1,4 +1,4 @@
-Back to [[Home]]
+Back to [[Home]] or go to [Development Wiki](https://github.com/xtrmstep/FhdSettings/wiki)
 ***
 The Settings service provides initial data for setting up crawler and analytical services at first start.
 It can be requested to obtain the following:
