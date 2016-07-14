@@ -1,4 +1,4 @@
-Back to [[Home]]
+Back to [[Home]] or go to [Development Wiki](https://github.com/xtrmstep/FhdCrawler/wiki)
 ***
 Description of the service prerequisites, architecture, data models and other aspects.
 # Crawler Prerequisites
