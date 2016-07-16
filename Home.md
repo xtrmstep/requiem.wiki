@@ -2,7 +2,7 @@ All list of components:
 - [[Crawler]] – crawl the web. [Repository](https://github.com/xtrmstep/FhdCrawler)
 - [[HTML Queue]]
 - [[Url Queue]] – url queue for crawling
-- [[Settings]] – provide settings to analizer and crawler [Repository](https://github.com/xtrmstep/FhdSettings)
+- [Settings](https://github.com/xtrmstep/FhdSettings/wiki) – provide settings to analizer and crawler
 - [[Analyzer]] – analyze likes, comments and other data which shows how a content is interesting
 - [[Raw Data Queue]]
 - [[Content Builder]] – use data from analyze and user activity to build a prepared data for views
