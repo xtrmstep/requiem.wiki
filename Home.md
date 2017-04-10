@@ -12,4 +12,4 @@ All list of components:
 - [[Relevance Calculator]]
 
 Topology schema:
-![topology](https://dl.dropboxusercontent.com/u/66359984/github-wiki/requiem/home-topology.png)
+![topology](http://binary-notes.ru/github/requiem/home-topology.png)
